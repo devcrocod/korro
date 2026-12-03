@@ -1,14 +1,14 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 # Bundled Analysis API + the kotlin-compiler jar it runs on. Held at 2.4.10 until 2.5.0: from 2.4.20 kotlin-compiler lacks
 # the decompiler and IntelliJ classes a standalone session needs (NoClassDefFoundError: ClsKotlinBinaryClassCache).
 analysisApi = "2.4.10"
 kotlinLanguage = "2.1"
 shadow = "9.6.1"
 pluginPublish = "2.2.1"
-kotlinxSerialization = "1.12.0"
+kotlinxSerialization = "1.13.0"
 caffeine = "3.3.1"
-junit = "5.14.4"
+junit = "5.14.5"
 mavenPublish = "0.37.0"
 
 [libraries]
