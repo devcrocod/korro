@@ -3,8 +3,6 @@ kotlin = "2.5.0"
 # Bundled Analysis API + the kotlin-compiler jar it runs on. Held at 2.4.10 until 2.5.0: from 2.4.20 kotlin-compiler lacks
 # the decompiler and IntelliJ classes a standalone session needs (NoClassDefFoundError: ClsKotlinBinaryClassCache).
 analysisApi = "2.4.10"
-# languageVersion/apiVersion for Korro's own code: the oldest the `kotlin` compiler accepts (2.5 takes 2.2+), because
-# korro-gradle-plugin runs on Gradle's embedded stdlib. Each Kotlin minor raises that floor: bump this along with it.
 kotlinLanguage = "2.2"
 shadow = "9.6.1"
 pluginPublish = "2.2.1"
